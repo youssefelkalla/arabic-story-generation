@@ -95,7 +95,7 @@ A weaker story that ends with an unrelated science fact (temperature 0.9):
 
 ## How to run
 
-The model (about 520 MB) is too large for GitHub. Download it here: _add model link_
+The model (about 520 MB) is too large for GitHub. Download the `aragpt2_stories_clean` folder from [Google Drive](https://drive.google.com/drive/folders/1pO5mJl7n-DkkkiWXjHCsOYV_au_FE9ui).
 
 **Interface on your computer** (Python 3.10 or newer). Put the model folder `aragpt2_stories_clean` next to `app.py`, then:
 
