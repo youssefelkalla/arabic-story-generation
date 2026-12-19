@@ -1,0 +1,9 @@
+.DS_Store
+# Model is too large for GitHub (see README)
+aragpt2_stories_clean/
+# Local working copies, already included in ML2_Project_Full.ipynb
+ML2_Project_final.ipynb
+Member3.ipynb
+*.webloc
+# Course handout
+NLP_Project_Ideas_Arabic_Datasets.docx
