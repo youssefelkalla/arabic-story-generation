@@ -4,7 +4,7 @@ Machine Learning 2 — Project 5. The user writes the opening of a story in Arab
 
 | Member | Name | Work |
 |---|---|---|
-| 1 | Yuri Salah | Dataset, cleaning and splitting |
+| 1 | Yara Salah | Dataset, cleaning and splitting |
 | 2 | Wasem Medhat | Baseline model and fine-tuning |
 | 3 | Youssef Ehab | Evaluation and Streamlit interface |
 
